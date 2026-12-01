@@ -1,0 +1,3 @@
+function	open_addr	stock_addr	evidence
+LegoRR::AITask_Callback_Remove	00402120	0048ead0	
+LegoRR::NERPFunc__GetPoweredBarracksBuilt	00455890	00490210	

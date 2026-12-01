@@ -1,0 +1,403 @@
+stock_addr	stock_name	object_function	module	stock_bytes	object_bytes	exact_bytes	status	detail
+004013a0	FUN_004013a0	Gods98::_noinline_Maths_Vector3DModulus	Gods98/Maths.cpp	55	64	55	match	
+00401420	FUN_00401420	Gods98::_noinline_Maths_Vector3DDistance	Gods98/Maths.cpp	69	80	69	match	
+004016f0	FUN_004016f0	Gods98::_noinline_Maths_Vector3DDotProduct	Gods98/Maths.cpp	39	48	39	match	
+00401840	FUN_00401840	LegoRR::Advisor_SetParameters	LegoRR/Advisor.cpp	77	80	77	match	
+00401890	FUN_00401890	LegoRR::Advisor_GetOrigPos	LegoRR/Advisor.cpp	35	48	35	match	
+00401c20	FUN_00401c20	LegoRR::Advisor_IsAnimating	LegoRR/Advisor.cpp	9	16	9	match	
+004020c0	FUN_004020c0	LegoRR::AITask_Shutdown	LegoRR/AITask.cpp	54	64	54	match	
+00403b40	FUN_00403b40	LegoRR::AITask_LiveObject_ClearPerforming	LegoRR/AITask.cpp	19	32	19	match	
+00406d10	FUN_00406d10	LegoRR::Creature_SetAnimationTime	LegoRR/Creature.cpp	24	32	24	match	
+00406da0	FUN_00406da0	LegoRR::Creature_GetAnimationTime	LegoRR/Creature.cpp	17	32	17	match	
+00406fe0	FUN_00406fe0	LegoRR::Creature_GetCarryNull	LegoRR/Creature.cpp	39	48	39	match	
+0040bd60	FUN_0040bd60	LegoRR::Detail_MakeTriangleSkewMatrix	LegoRR/Detail.cpp	87	96	87	match	
+0040c570	FUN_0040c570	LegoRR::Effect_GetBlockPos_RockFall	LegoRR/Effects.cpp	54	64	54	match	
+0040dd90	FUN_0040dd90	LegoRR::ElectricFence_GetDirectionBetweenBlocks	LegoRR/ElectricFence.cpp	174	176	174	match	
+0040fcc0	FUN_0040fcc0	LegoRR::Flocks_MathX_Vector3DRandomMultiply	LegoRR/Flocks.cpp	58	64	58	match	
+0040ff50	FUN_0040ff50	LegoRR::Flocks_RandomiseAll	LegoRR/Flocks.cpp	24	32	24	match	
+0040ff70	FUN_0040ff70	LegoRR::Flocks_SetParameters1	LegoRR/Flocks.cpp	32	32	32	match	
+0040ffe0	FUN_0040ffe0	LegoRR::Flocks_SetGlobal_AndAllSubdataParameters	LegoRR/Flocks.cpp	59	64	59	match	
+00410070	FUN_00410070	LegoRR::Flocks_SetAllSubdataVectorC	LegoRR/Flocks.cpp	24	32	24	match	
+00410280	FUN_00410280	LegoRR::Flocks_CompareAllVecs_0_c	LegoRR/Flocks.cpp	38	48	38	match	
+00410b30	FUN_00410b30	Gods98::_noinline_msx	Gods98/Input.cpp	6	16	6	match	
+00410b40	FUN_00410b40	Gods98::_noinline_msy	Gods98/Input.cpp	6	16	6	match	
+00410b50	FUN_00410b50	Gods98::_noinline_mslb	Gods98/Input.cpp	6	16	6	match	
+00411f00	FUN_00411f00	LegoRR::Front_Input_GetKeyCharacter	LegoRR/FrontEnd.cpp	12	16	12	match	
+00416de0	FUN_00416de0	LegoRR::Front_IsTriggerMissionQuit	LegoRR/FrontEnd.cpp	14	16	14	match	
+00416df0	FUN_00416df0	LegoRR::Front_IsTriggerMissionRestart	LegoRR/FrontEnd.cpp	14	16	14	match	
+0041a2f0	FUN_0041a2f0	LegoRR::Interface_GetFont	LegoRR/Interface.cpp	6	16	6	match	
+0041b9b0	FUN_0041b9b0	LegoRR::Interface_GetFlashingState	LegoRR/Interface.cpp	6	16	6	match	
+0041c9f0	FUN_0041c9f0	LegoRR::Interface_SetIconFlag8	LegoRR/Interface.cpp	41	48	41	match	
+0041ca20	FUN_0041ca20	LegoRR::Interface_SetObjectIconFlag8	LegoRR/Interface.cpp	61	64	61	match	
+0041ca60	FUN_0041ca60	LegoRR::Interface_GetIconFlag8	LegoRR/Interface.cpp	15	16	15	match	
+0041cc80	FUN_0041cc80	LegoRR::Interface_SetDat_004decd8_004decdc	LegoRR/Interface.cpp	81	96	81	match	
+0041cce0	FUN_0041cce0	LegoRR::Interface_SetHoverArea	LegoRR/Interface.cpp	75	80	75	match	
+0041ee60	FUN_0041ee60	LegoRR::Interface_SetFloatTo25_004df1ec_AndUnsetFlags800_004df1f8	LegoRR/Interface.cpp	24	32	24	match	
+0041f3c0	FUN_0041f3c0	LegoRR::Interface_ReqestDigBlock	LegoRR/Interface.cpp	19	32	19	match	
+0041f400	FUN_0041f400	LegoRR::Interface_ReqestDigBlock	LegoRR/Interface.cpp	19	32	19	match	
+0041f980	FUN_0041f980	LegoRR::Level_IncCrystalsPickedUp	LegoRR/Lego.cpp	16	16	16	match	
+0041f990	FUN_0041f990	LegoRR::Level_IncOrePickedUp	LegoRR/Lego.cpp	16	16	16	match	
+00423080	FUN_00423080	LegoRR::Lego_GetCurrentCamera_Container	LegoRR/Lego.cpp	33	48	33	match	
+004230b0	FUN_004230b0	LegoRR::_noinline_Lego_GetElapsedAbs	LegoRR/Lego.cpp	7	16	7	match	
+00426230	FUN_00426230	LegoRR::_noinline_Lego_GetMouseWorldPosition	LegoRR/Lego.cpp	31	32	31	match	
+00429860	FUN_00429860	LegoRR::_noinline_Lego_GetObjectUpgradeTime	LegoRR/Lego.cpp	18	32	18	match	
+0042b500	FUN_0042b500	LegoRR::_noinline_Lego_GetRadarMap	LegoRR/Lego.cpp	12	16	12	match	
+004319b0	FUN_004319b0	LegoRR::Lego_GetBlockTerrain	LegoRR/Lego.cpp	38	48	38	match	
+004323c0	FUN_004323c0	LegoRR::Level_Block_UnsetGeneratePower	LegoRR/Lego.cpp	40	48	40	match	
+00432c20	FUN_00432c20	LegoRR::Level_Block_IsDestroyedConnection	LegoRR/Lego.cpp	39	48	39	match	
+00433000	FUN_00433000	LegoRR::Level_Block_IsCornerInner	LegoRR/Lego.cpp	39	48	39	match	
+004332c0	FUN_004332c0	LegoRR::Level_Block_GetDirection	LegoRR/Lego.cpp	38	48	38	match	
+00435190	FUN_00435190	LegoRR::_noinline_Lego_GetSurfaceTypeSFX	LegoRR/Lego.cpp	12	16	12	match	
+00436b87	FUN_00436b87	LegoRR::Camera_Move	LegoRR/LegoCamera.cpp	139	139	139	match	
+00438b80	FUN_00438b80	LegoRR::LegoObject_SearchNearest	LegoRR/LegoObject.cpp	98	112	98	match	
+0044c110	FUN_0044c110	LegoRR::LegoObject_ExpireFreeze	LegoRR/LegoObject.cpp	49	64	49	match	
+0044d710	FUN_0044d710	LegoRR::LightEffects_RandomizeFadeSpeedRGB	LegoRR/LightEffects.cpp	66	80	66	match	
+0044da20	FUN_0044da20	LegoRR::LightEffects_SetDimmerMode	LegoRR/LightEffects.cpp	34	48	34	match	
+004526c0	FUN_004526c0	LegoRR::Message_SelectObject	LegoRR/Message.cpp	21	32	21	match	
+00453200	FUN_00453200	LegoRR::NERPsFile_GetMessageLine	LegoRR/NERPs.cpp	27	32	27	match	
+00456640	FUN_00456640	LegoRR::NERPsRuntime_IsMessagePermit	LegoRR/NERPs.cpp	6	16	6	match	
+0045a6e0	FUN_0045a6e0	LegoRR::Panel_SetPosition	LegoRR/Panels.cpp	31	32	31	match	
+0045ab90	FUN_0045ab90	LegoRR::Panel_IsSliding	LegoRR/Panels.cpp	20	32	20	match	
+0045b610	FUN_0045b610	LegoRR::Panel_PriorityList_ResetButtons	LegoRR/Panels.cpp	13	16	13	match	
+0045c4a0	FUN_0045c4a0	LegoRR::Panel_AirMeter_SetOxygenLow	LegoRR/Panels.cpp	10	16	10	match	
+0045d370	FUN_0045d370	LegoRR::Priorities_SetHoverArea	LegoRR/Priorities.cpp	75	80	75	match	
+0045d8a0	FUN_0045d8a0	Gods98::Viewport_SmoothSetField	Gods98/Viewports.cpp	12	16	12	match	
+0045f7b0	FUN_0045f7b0	LegoRR::Reward_FreeItemImage	LegoRR/Rewards.cpp	20	32	20	match	
+0045f7d0	FUN_0045f7d0	LegoRR::Reward_FreeItemFont	LegoRR/Rewards.cpp	20	32	20	match	
+00462880	FUN_00462880	LegoRR::RewardQuota_RockMonsterDestroyed	LegoRR/Rewards.cpp	7	16	7	match	
+004634f0	FUN_004634f0	LegoRR::Roof_AddVisibleBlock	LegoRR/Roof.cpp	73	80	73	match	
+00463ed0	FUN_00463ed0	LegoRR::ScrollInfo_SetSubStruct28_Fields1C_20	LegoRR/ScrollInfo.cpp	45	48	45	match	
+00466750	FUN_00466750	LegoRR::SpiderWeb_Remove	LegoRR/SpiderWeb.cpp	132	144	132	match	
+00469b80	FUN_00469b80	LegoRR::StatsObject_GetCapacity	LegoRR/Stats.cpp	48	48	48	match	
+00469be0	FUN_00469be0	LegoRR::StatsObject_GetCarryStart	LegoRR/Stats.cpp	48	48	48	match	
+00469d00	FUN_00469d00	LegoRR::StatsObject_GetWakeRadius	LegoRR/Stats.cpp	17	32	17	match	
+00469d90	FUN_00469d90	LegoRR::StatsObject_GetAlertRadius	LegoRR/Stats.cpp	14	16	14	match	
+00469e40	FUN_00469e40	LegoRR::StatsObject_GetSurveyRadius	LegoRR/Stats.cpp	17	32	17	match	
+00469ec0	FUN_00469ec0	LegoRR::Stats_GetStatsFlags1	LegoRR/Stats.cpp	25	32	25	match	
+00469f60	FUN_00469f60	LegoRR::Stats_GetWaterEntrances	LegoRR/Stats.cpp	43	48	43	match	
+0046a020	FUN_0046a020	LegoRR::StatsObject_GetAttackRadius	LegoRR/Stats.cpp	17	32	17	match	
+0046a040	FUN_0046a040	LegoRR::StatsObject_GetStampRadius	LegoRR/Stats.cpp	17	32	17	match	
+0046a080	FUN_0046a080	LegoRR::StatsObject_GetUpgradeTime	LegoRR/Stats.cpp	17	32	17	match	
+0046a0f0	FUN_0046a0f0	LegoRR::Stats_GetUpgradeCostStuds	LegoRR/Stats.cpp	43	48	43	match	
+0046a190	FUN_0046a190	LegoRR::StatsObject_GetFlocks_Randomness	LegoRR/Stats.cpp	17	32	17	match	
+0046a250	FUN_0046a250	LegoRR::StatsObject_GetFlocks_AttackTime	LegoRR/Stats.cpp	17	32	17	match	
+0046a290	FUN_0046a290	LegoRR::StatsObject_GetPusherDist	LegoRR/Stats.cpp	17	32	17	match	
+0046a2b0	FUN_0046a2b0	LegoRR::StatsObject_GetPusherDamage	LegoRR/Stats.cpp	17	32	17	match	
+0046a2d0	FUN_0046a2d0	LegoRR::StatsObject_GetLaserDamage	LegoRR/Stats.cpp	17	32	17	match	
+0046a2f0	FUN_0046a2f0	LegoRR::StatsObject_GetFreezerDamage	LegoRR/Stats.cpp	17	32	17	match	
+0046a310	FUN_0046a310	LegoRR::StatsObject_GetFreezerTime	LegoRR/Stats.cpp	17	32	17	match	
+0046a700	FUN_0046a700	LegoRR::Teleporter_UpdateService	LegoRR/Teleporter.cpp	46	48	46	match	
+0046d1a0	FUN_0046d1a0	LegoRR::Vehicle_GetAnimationTime	LegoRR/Vehicle.cpp	17	32	17	match	
+0046da90	FUN_0046da90	LegoRR::Vehicle_GetDrillNull	LegoRR/Vehicle.cpp	48	48	48	match	
+0046f170	FUN_0046f170	LegoRR::Weapon_GetWeaponRange	LegoRR/Weapons.cpp	34	48	34	match	
+0046f1a0	FUN_0046f1a0	LegoRR::Weapon_GetWallDestroyTime	LegoRR/Weapons.cpp	41	48	41	match	
+004712f0	FUN_004712f0	LegoRR::Weapon_LegoObject_GetWeaponTimer	LegoRR/Weapons.cpp	25	32	25	match	
+00471310	FUN_00471310	LegoRR::Weapon_LegoObject_SetWeaponTimer	LegoRR/Weapons.cpp	29	32	29	match	
+00471860	FUN_00471860	LegoRR::Weapon_RayCast	LegoRR/Weapons.cpp	104	112	104	match	
+00471a20	FUN_00471a20	LegoRR::Weapon_GetFireNull	LegoRR/Weapons.cpp	19	32	19	match	
+00471a40	FUN_00471a40	LegoRR::Weapon_GetXPivotNull	LegoRR/Weapons.cpp	13	16	13	match	
+00471a50	FUN_00471a50	LegoRR::Weapon_GetYPivotNull	LegoRR/Weapons.cpp	13	16	13	match	
+00471c70	FUN_00471c70	LegoRR::Weapon_GetFireDirection	LegoRR/Weapons.cpp	36	48	36	match	
+00473b20	FUN_00473b20	Gods98::Container_Hide2	Gods98/Containers.cpp	29	32	29	match	
+00473db0	FUN_00473db0	Gods98::Container_GetUserData	Gods98/Containers.cpp	8	16	8	match	
+00475070	FUN_00475070	Gods98::Container_Transform	Gods98/Containers.cpp	26	32	26	match	
+00475090	FUN_00475090	Gods98::Container_InverseTransform	Gods98/Containers.cpp	26	32	26	match	
+00476d80	FUN_00476d80	Gods98::Viewport_Shutdown	Gods98/Viewports.cpp	59	64	59	match	
+00477fd0	FUN_00477fd0	Gods98::Main_SetState	Gods98/Main.cpp	47	48	47	match	
+00478df0	FUN_00478df0	Gods98::Config_Initialise	Gods98/Config.cpp	37	48	37	match	
+00478e20	FUN_00478e20	Gods98::Config_Shutdown	Gods98/Config.cpp	54	64	54	match	
+00479d50	FUN_00479d50	Gods98::Matrix_RotX	Gods98/Maths.cpp	66	80	66	match	
+00479da0	FUN_00479da0	Gods98::Matrix_RotY	Gods98/Maths.cpp	65	80	65	match	
+00479df0	FUN_00479df0	Gods98::Matrix_RotZ	Gods98/Maths.cpp	65	80	65	match	
+00479e40	FUN_00479e40	Gods98::Matrix_Translate	Gods98/Maths.cpp	37	48	37	match	
+0047b0d0	FUN_0047b0d0	Gods98::Sound3D_GetBufferVolume	Gods98/3DSound.cpp	21	32	21	match	
+0047c160	FUN_0047c160	Gods98::Sound3D_MinVolume	Gods98/3DSound.cpp	6	16	6	match	
+0047c170	FUN_0047c170	Gods98::DirectDraw_Initialise	Gods98/DirectDraw.cpp	68	80	68	match	
+0047c1c0	FUN_0047c1c0	Gods98::DirectDraw_EnumDrivers	Gods98/DirectDraw.cpp	39	48	39	match	
+0047d430	FUN_0047d430	Gods98::Image_Shutdown	Gods98/Images.cpp	59	64	59	match	
+0047ec80	FUN_0047ec80	Gods98::Animation_Initialise	Gods98/Animation.cpp	14	16	14	match	
+00482780	FUN_00482780	Gods98::Mesh_IsGroupHidden	Gods98/Mesh.cpp	29	32	29	match	
+00485a00	FUN_00485a00	Gods98::TextWindow_GetInfo	Gods98/TextWindow.cpp	29	32	29	match	
+00485e80	FUN_00485e80	Gods98::Draw_Initialise	Gods98/Draw.cpp	29	32	29	match	
+00485fb0	FUN_00485fb0	Gods98::Draw_GetClipWindow	Gods98/Draw.cpp	52	64	52	match	
+0048b260	FUN_0048b260	Gods98::Error_Initialise	Gods98/Errors.cpp	28	32	28	match	
+0048b280	FUN_0048b280	Gods98::Error_FullScreen	Gods98/Errors.cpp	10	16	10	match	
+0048d920	__fpmath	_fpmath	VC5 archive/LIBC.LIB/fpinit.obj	23	32	23	match	
+0048d940	FUN_0048d940	_cfltcvt_init	VC5 archive/LIBC.LIB/fpinit.obj	56	64	56	match	
+0048d980	FUN_0048d980	atof	VC5 archive/LIBC.LIB/atof.obj	87	96	87	match	
+0048d9e0	FUN_0048d9e0	sprintf	VC5 archive/LIBC.LIB/sprintf.obj	104	112	104	match	
+0048dad0	FUN_0048dad0	atol	VC5 archive/LIBC.LIB/atox.obj	153	160	153	match	
+0048db70	FUN_0048db70	atoi	VC5 archive/LIBC.LIB/atox.obj	14	16	14	match	
+0048db80	FUN_0048db80	free	VC5 archive/LIBC.LIB/free.obj	74	80	74	match	
+0048dbd0	FUN_0048dbd0	malloc	VC5 archive/LIBC.LIB/malloc.obj	20	32	20	match	
+0048dbf0	FUN_0048dbf0	_nh_malloc	VC5 archive/LIBC.LIB/malloc.obj	68	80	68	match	
+0048dc40	FUN_0048dc40	_heap_alloc	VC5 archive/LIBC.LIB/malloc.obj	56	64	56	match	
+0048dc80	FUN_0048dc80	realloc	VC5 archive/LIBC.LIB/realloc.obj	410	416	410	match	
+0048de20	FUN_0048de20	qsort	VC5 archive/LIBC.LIB/qsort.obj	421	432	421	match	
+0048dfd0	FUN_0048dfd0	shortsort	VC5 archive/LIBC.LIB/qsort.obj	89	96	89	match	
+0048e030	FUN_0048e030	swap	VC5 archive/LIBC.LIB/qsort.obj	44	48	44	match	
+0048e060	__ftol	_ftol	VC5 archive/LIBC.LIB/ftol.obj	39	39	39	match	
+0048e090	FUN_0048e090	_CIacos	VC5 archive/LIBC.LIB/acos.obj	20	20	20	match	
+0048e1aa	FUN_0048e1aa	exp	VC5 archive/LIBC.LIB/87ctran.obj	10	10	10	match	
+0048e1e0	FUN_0048e1e0	vsprintf	VC5 archive/LIBC.LIB/vsprintf.obj	104	112	104	match	
+0048e250	FUN_0048e250	_alloca_probe	VC5 archive/LIBC.LIB/chkstk.obj	47	47	47	match	
+0048e280	FUN_0048e280	floor	VC5 archive/LIBC.LIB/floor.obj	249	256	249	match	
+0048e380	FUN_0048e380	toupper	VC5 archive/LIBC.LIB/toupper.obj	252	256	252	match	
+0048e480	FUN_0048e480	_cinit	VC5 archive/LIBC.LIB/crt0dat.obj	48	48	48	match	
+0048e4b0	FUN_0048e4b0	exit	VC5 archive/LIBC.LIB/crt0dat.obj	18	32	18	match	
+0048e4d0	__exit	_exit	VC5 archive/LIBC.LIB/crt0dat.obj	18	32	18	match	
+0048e4f0	FUN_0048e4f0	doexit	VC5 archive/LIBC.LIB/crt0dat.obj	164	176	164	match	
+0048e5a0	FUN_0048e5a0	_initterm	VC5 archive/LIBC.LIB/crt0dat.obj	32	32	32	match	
+0048e680	FUN_0048e680	fabs	VC5 archive/LIBC.LIB/fabs.obj	229	240	229	match	
+0048e770	_strncpy	strncpy	VC5 archive/LIBC.LIB/strncpy.obj	254	254	254	match	
+0048e870	FUN_0048e870	_finite	VC5 archive/LIBC.LIB/ieeemisc.obj	22	32	22	match	
+0048e890	FUN_0048e890	sscanf	VC5 archive/LIBC.LIB/sscanf.obj	66	80	66	match	
+0048e8e0	FUN_0048e8e0	ceil	VC5 archive/LIBC.LIB/ceil.obj	249	256	249	match	
+0048e9e0	__alldiv	_alldiv	VC5 archive/LIBC.LIB/lldiv.obj	170	170	170	match	
+0048ea90	__allmul	_allmul	VC5 archive/LIBC.LIB/llmul.obj	52	52	52	match	
+0048ead0	FUN_0048ead0	operator_new	VC5 archive/LIBC.LIB/new.obj	16	16	16	match	
+0048eae0	FUN_0048eae0	fclose	VC5 archive/LIBC.LIB/fclose.obj	119	128	119	match	
+0048eb60	FUN_0048eb60	_fsopen	VC5 archive/LIBC.LIB/fopen.obj	35	48	35	match	
+0048eb90	FUN_0048eb90	fopen	VC5 archive/LIBC.LIB/fopen.obj	21	32	21	match	
+0048ebb0	FUN_0048ebb0	_JumpToContinuation	VC5 archive/LIBC.LIB/trnsctrl.obj	45	54	45	match	
+0048ebf0	FUN_0048ebf0	_CallMemberFunction0	VC5 archive/LIBC.LIB/trnsctrl.obj	7	7	7	match	
+0048ec00	FUN_0048ec00	_UnwindNestedFrames	VC5 archive/LIBC.LIB/trnsctrl.obj	86	86	86	match	
+0048ec60	FUN_0048ec60	__CxxFrameHandler	VC5 archive/LIBC.LIB/trnsctrl.obj	60	64	60	match	
+0048eca0	FUN_0048eca0	_CallCatchBlock2	VC5 archive/LIBC.LIB/trnsctrl.obj	91	96	91	match	
+0048ed00	FUN_0048ed00	CatchGuardHandler	VC5 archive/LIBC.LIB/trnsctrl.obj	42	48	42	match	
+0048ed30	FUN_0048ed30	_CallSETranslator	VC5 archive/LIBC.LIB/trnsctrl.obj	202	202	202	match	
+0048ee00	FUN_0048ee00	TranslatorGuardHandler	VC5 archive/LIBC.LIB/trnsctrl.obj	124	129	124	match	
+0048ee90	FUN_0048ee90	_GetRangeOfTrysToCheck	VC5 archive/LIBC.LIB/trnsctrl.obj	127	128	127	match	
+0048ef10	__global_unwind2	_global_unwind2	VC5 archive/LIBC.LIB/exsup.obj	32	32	32	match	
+0048ef52	__local_unwind2	_local_unwind2	VC5 archive/LIBC.LIB/exsup.obj	104	104	104	match	
+0048efba	__abnormal_termination	_abnormal_termination	VC5 archive/LIBC.LIB/exsup.obj	35	35	35	match	
+0048efdd	__NLG_Notify1	_NLG_Notify1	VC5 archive/LIBC.LIB/exsup.obj	9	9	9	match	
+0048efe6	FUN_0048efe6	_NLG_Notify	VC5 archive/LIBC.LIB/exsup.obj	24	24	24	match	
+0048f000	entry	WinMainCRTStartup	VC5 archive/LIBC.LIB/wincrt0.obj	372	416	372	match	
+0048f1a0	__amsg_exit	_amsg_exit	VC5 archive/LIBC.LIB/wincrt0.obj	38	48	38	match	
+0048f1d0	FUN_0048f1d0	_isctype	VC5 archive/LIBC.LIB/isctype.obj	147	160	147	match	
+0048f270	_strncmp	strncmp	VC5 archive/LIBC.LIB/strncmp.obj	56	56	56	match	
+0048f2b0	FUN_0048f2b0	ftell	VC5 archive/LIBC.LIB/ftell.obj	417	432	417	match	
+0048f460	FUN_0048f460	fseek	VC5 archive/LIBC.LIB/fseek.obj	150	160	150	match	
+0048f500	FUN_0048f500	fwrite	VC5 archive/LIBC.LIB/fwrite.obj	326	336	326	match	
+0048f650	FUN_0048f650	remove	VC5 archive/LIBC.LIB/unlink.obj	45	48	45	match	
+0048f680	FUN_0048f680	_chmod	VC5 archive/LIBC.LIB/chmod.obj	66	80	66	match	
+0048f6d0	FUN_0048f6d0	_mkdir	VC5 archive/LIBC.LIB/mkdir.obj	47	48	47	match	
+0048f700	FUN_0048f700	_findfirst	VC5 archive/LIBC.LIB/findfile.obj	254	304	254	match	
+0048f830	FUN_0048f830	_findnext	VC5 archive/LIBC.LIB/findfile.obj	246	288	246	match	
+0048f950	FUN_0048f950	_findclose	VC5 archive/LIBC.LIB/findfile.obj	32	32	32	match	
+0048f970	FUN_0048f970	__timet_from_ft	VC5 archive/LIBC.LIB/findfile.obj	140	144	140	match	
+0048fa00	FUN_0048fa00	_getcwd	VC5 archive/LIBC.LIB/getcwd.obj	21	32	21	match	
+0048fa20	FUN_0048fa20	_getdcwd	VC5 archive/LIBC.LIB/getcwd.obj	291	304	291	match	
+0048fb50	FUN_0048fb50	_validdrive	VC5 archive/LIBC.LIB/getcwd.obj	64	64	64	match	
+0048fb90	FUN_0048fb90	fread	VC5 archive/LIBC.LIB/fread.obj	316	320	316	match	
+0048fcd0	_fflush	fflush	VC5 archive/LIBC.LIB/fflush.obj	68	80	68	match	
+0048fd20	FUN_0048fd20	_flush	VC5 archive/LIBC.LIB/fflush.obj	110	112	110	match	
+0048fd90	__flushall	_flushall	VC5 archive/LIBC.LIB/fflush.obj	11	16	11	match	
+0048fda0	_flsall	flsall	VC5 archive/LIBC.LIB/fflush.obj	114	128	114	match	
+0048fe20	FUN_0048fe20	fgetc	VC5 archive/LIBC.LIB/fgetc.obj	33	48	33	match	
+0048fe50	FUN_0048fe50	fgets	VC5 archive/LIBC.LIB/fgets.obj	114	128	114	match	
+0048fed0	FUN_0048fed0	vfprintf	VC5 archive/LIBC.LIB/vfprintf.obj	55	64	55	match	
+0048ff10	__strcmpi	_strcmpi	VC5 archive/LIBC.LIB/stricmp.obj	140	140	140	match	
+0048ffa0	FUN_0048ffa0	_fullpath	VC5 archive/LIBC.LIB/fullpath.obj	198	208	198	match	
+00490070	FUN_00490070	fscanf	VC5 archive/LIBC.LIB/fscanf.obj	24	32	24	match	
+00490090	FUN_00490090	_splitpath	VC5 archive/LIBC.LIB/splitpat.obj	369	384	369	match	
+00490210	__setdefaultprecision	_setdefaultprecision	VC5 archive/LIBC.LIB/fp8.obj	19	32	19	match	
+00490230	FUN_00490230	_ms_p5_test_fdiv	VC5 archive/LIBC.LIB/testfdiv.obj	80	80	80	match	
+00490280	FUN_00490280	_ms_p5_mp_test_fdiv	VC5 archive/LIBC.LIB/testfdiv.obj	41	48	41	match	
+004902b0	FUN_004902b0	_forcdecpt	VC5 archive/LIBC.LIB/cvt.obj	93	96	93	match	
+00490400	FUN_00490400	_cftoe	VC5 archive/LIBC.LIB/cvt.obj	316	320	316	match	
+00490540	FUN_00490540	_cftof	VC5 archive/LIBC.LIB/cvt.obj	249	256	249	match	
+00490640	FUN_00490640	_cftog	VC5 archive/LIBC.LIB/cvt.obj	174	176	174	match	
+004906f0	FUN_004906f0	_cftoe_g	VC5 archive/LIBC.LIB/cvt.obj	43	48	43	match	
+00490720	FUN_00490720	_cftof_g	VC5 archive/LIBC.LIB/cvt.obj	38	48	38	match	
+00490750	FUN_00490750	_cfltcvt	VC5 archive/LIBC.LIB/cvt.obj	112	112	112	match	
+004907c0	FUN_004907c0	_shift	VC5 archive/LIBC.LIB/cvt.obj	41	48	41	match	
+004907f0	FUN_004907f0	_fltin	VC5 archive/LIBC.LIB/cfin.obj	161	176	161	match	
+004908a0	FUN_004908a0	_flsbuf	VC5 archive/LIBC.LIB/_flsbuf.obj	301	304	301	match	
+004909d0	FUN_004909d0	_output	VC5 archive/LIBC.LIB/output.obj	2172	2448	2172	match	
+00491360	FUN_00491360	write_char	VC5 archive/LIBC.LIB/output.obj	66	80	66	match	
+004913b0	FUN_004913b0	write_multi_char	VC5 archive/LIBC.LIB/output.obj	57	64	57	match	
+004913f0	FUN_004913f0	write_string	VC5 archive/LIBC.LIB/output.obj	61	64	61	match	
+00491430	FUN_00491430	get_int_arg	VC5 archive/LIBC.LIB/cprintf.obj	17	32	17	match	
+00491450	FUN_00491450	get_int64_arg	VC5 archive/LIBC.LIB/cprintf.obj	18	32	18	match	
+00491470	FUN_00491470	get_short_arg	VC5 archive/LIBC.LIB/cprintf.obj	18	32	18	match	
+004914a0	FUN_004914a0	strchr	VC5 archive/LIBC.LIB/strchr.obj	188	188	188	match	
+00491560	FUN_00491560	_heap_init	VC5 archive/LIBC.LIB/heapinit.obj	55	64	55	match	
+004915a0	FUN_004915a0	__sbh_new_region	VC5 archive/LIBC.LIB/sbheap.obj	354	368	354	match	
+00491710	FUN_00491710	__sbh_release_region	VC5 archive/LIBC.LIB/sbheap.obj	91	96	91	match	
+00491770	FUN_00491770	__sbh_decommit_pages	VC5 archive/LIBC.LIB/sbheap.obj	205	208	205	match	
+00491840	FUN_00491840	__sbh_find_block	VC5 archive/LIBC.LIB/sbheap.obj	89	96	89	match	
+004918a0	FUN_004918a0	__sbh_free_block	VC5 archive/LIBC.LIB/sbheap.obj	83	96	83	match	
+00491900	FUN_00491900	__sbh_alloc_block	VC5 archive/LIBC.LIB/sbheap.obj	563	576	563	match	
+00491b40	FUN_00491b40	__sbh_alloc_block_from_page	VC5 archive/LIBC.LIB/sbheap.obj	370	384	370	match	
+00491cc0	FUN_00491cc0	__sbh_resize_block	VC5 archive/LIBC.LIB/sbheap.obj	196	208	196	match	
+00491d90	FUN_00491d90	_callnewh	VC5 archive/LIBC.LIB/handler.obj	32	32	32	match	
+00491db0	__trandisp1	_trandisp1	VC5 archive/LIBC.LIB/87disp.obj	103	103	103	match	
+00491e17	__trandisp2	_trandisp2	VC5 archive/LIBC.LIB/87disp.obj	140	140	140	match	
+00491f80	FUN_00491f80	_startTwoArgErrorHandling	VC5 archive/LIBC.LIB/genexcep.obj	23	23	23	match	
+00491f97	__startOneArgErrorHandling	_startOneArgErrorHandling	VC5 archive/LIBC.LIB/genexcep.obj	60	60	60	match	
+00491ff5	FUN_00491ff5	_load_CW	VC5 archive/LIBC.LIB/common.obj	23	23	23	match	
+0049200c	FUN_0049200c	_convertTOStoQNaN	VC5 archive/LIBC.LIB/common.obj	25	25	25	match	
+00492025	FUN_00492025	_fload_withFB	VC5 archive/LIBC.LIB/common.obj	67	67	67	match	
+00492068	FUN_00492068	_checkTOS_withFB	VC5 archive/LIBC.LIB/common.obj	22	22	22	match	
+0049208b	__math_exit	_math_exit	VC5 archive/LIBC.LIB/common.obj	42	42	42	match	
+00492170	__cintrindisp2	_cintrindisp2	VC5 archive/LIBC.LIB/87cdisp.obj	62	62	62	match	
+004921ae	__cintrindisp1	_cintrindisp1	VC5 archive/LIBC.LIB/87cdisp.obj	54	54	54	match	
+004921e4	__ctrandisp2	_ctrandisp2	VC5 archive/LIBC.LIB/87cdisp.obj	58	369	58	match	
+00492355	__ctrandisp1	_ctrandisp1	VC5 archive/LIBC.LIB/87cdisp.obj	44	44	44	match	
+00492381	__fload	_fload	VC5 archive/LIBC.LIB/87cdisp.obj	60	60	60	match	
+00492bc6	FUN_00492bc6	_fprem_common	VC5 archive/LIBC.LIB/adj_fdiv.obj	518	518	518	match	
+00492dcc	FUN_00492dcc	_adj_fprem	VC5 archive/LIBC.LIB/adj_fdiv.obj	178	178	178	match	
+00493150	FUN_00493150	_frnd	VC5 archive/LIBC.LIB/frnd.obj	21	32	21	match	
+00493170	FUN_00493170	_handle_qnan1	VC5 archive/LIBC.LIB/fpexcept.obj	79	80	79	match	
+004931c0	FUN_004931c0	_except1	VC5 archive/LIBC.LIB/fpexcept.obj	188	192	188	match	
+00493280	FUN_00493280	_raise_exc	VC5 archive/LIBC.LIB/fpexcept.obj	804	832	804	match	
+004935c0	FUN_004935c0	_handle_exc	VC5 archive/LIBC.LIB/fpexcept.obj	816	816	816	match	
+004938f0	FUN_004938f0	_umatherr	VC5 archive/LIBC.LIB/fpexcept.obj	173	176	173	match	
+004939a0	FUN_004939a0	_set_errno	VC5 archive/LIBC.LIB/fpexcept.obj	38	48	38	match	
+004939d0	FUN_004939d0	_get_fname	VC5 archive/LIBC.LIB/fpexcept.obj	37	48	37	match	
+00493a00	FUN_00493a00	_errcode	VC5 archive/LIBC.LIB/fpexcept.obj	55	64	55	match	
+00493a40	FUN_00493a40	_set_exp	VC5 archive/LIBC.LIB/util.obj	57	64	57	match	
+00493a80	FUN_00493a80	_sptype	VC5 archive/LIBC.LIB/util.obj	92	96	92	match	
+00493ae0	FUN_00493ae0	_decomp	VC5 archive/LIBC.LIB/util.obj	256	256	256	match	
+00493be0	FUN_00493be0	_statfp	VC5 archive/LIBC.LIB/fpctrl.obj	16	16	16	match	
+00493bf0	FUN_00493bf0	_clrfp	VC5 archive/LIBC.LIB/fpctrl.obj	17	32	17	match	
+00493c10	FUN_00493c10	_ctrlfp	VC5 archive/LIBC.LIB/fpctrl.obj	40	48	40	match	
+00493c40	FUN_00493c40	_set_statfp	VC5 archive/LIBC.LIB/fpctrl.obj	89	96	89	match	
+00493ca0	FUN_00493ca0	__crtLCMapStringA	VC5 archive/LIBC.LIB/aw_map.obj	540	544	540	match	
+00493ec0	FUN_00493ec0	strncnt	VC5 archive/LIBC.LIB/aw_cmp.obj	47	48	47	match	
+00493ef0	FUN_00493ef0	_input	VC5 archive/LIBC.LIB/input.obj	3193	3392	3193	match	
+00494c30	FUN_00494c30	_hextodec	VC5 archive/LIBC.LIB/cscanf.obj	57	64	57	match	
+00494c70	FUN_00494c70	fgetc	VC5 archive/LIBC.LIB/fgetc.obj	33	48	33	match	
+00494ca0	FUN_00494ca0	_un_inc	VC5 archive/LIBC.LIB/input.obj	24	32	24	match	
+00494cc0	FUN_00494cc0	_whiteout	VC5 archive/LIBC.LIB/input.obj	72	80	72	match	
+00494d10	FUN_00494d10	_close	VC5 archive/LIBC.LIB/close.obj	210	224	210	match	
+00494df0	FUN_00494df0	_freebuf	VC5 archive/LIBC.LIB/_freebuf.obj	51	64	51	match	
+00494e30	FUN_00494e30	_openfile	VC5 archive/LIBC.LIB/_open.obj	347	464	347	match	
+00495000	FUN_00495000	_getstream	VC5 archive/LIBC.LIB/stream.obj	132	144	132	match	
+00495090	FUN_00495090	__InternalCxxFrameHandler	VC5 archive/LIBC.LIB/frame.obj	199	208	199	match	
+00495160	FUN_00495160	FindHandler	VC5 archive/LIBC.LIB/frame.obj	688	688	688	match	
+00495410	FUN_00495410	FindHandlerForForeignException	VC5 archive/LIBC.LIB/frame.obj	206	208	206	match	
+004954e0	FUN_004954e0	__FrameUnwindToState	VC5 archive/LIBC.LIB/frame.obj	138	192	138	match	
+004955a0	ArrayUnwindFilter	ArrayUnwindFilter	VC5 archive/LIBC.LIB/ehvecdtr.obj	22	32	22	match	
+004955c0	FUN_004955c0	CatchIt	VC5 archive/LIBC.LIB/frame.obj	137	144	137	match	
+00495650	FUN_00495650	CallCatchBlock	VC5 archive/LIBC.LIB/frame.obj	169	336	169	match	
+004957a0	?ExFilterRethrow@@YAHPAU_EXCEPTION_POINTERS@@@Z	ExFilterRethrow	VC5 archive/LIBC.LIB/frame.obj	45	48	45	match	
+004957d0	FUN_004957d0	BuildCatchObject	VC5 archive/LIBC.LIB/frame.obj	499	528	499	match	
+004959e0	FUN_004959e0	_DestructExceptionObject	VC5 archive/LIBC.LIB/frame.obj	98	128	98	match	
+00495a60	FUN_00495a60	AdjustPointer	VC5 archive/LIBC.LIB/frame.obj	37	48	37	match	
+00495a90	__CallSettingFrame@12	_CallSettingFrame	VC5 archive/LIBC.LIB/lowhelpr.obj	76	76	76	match	
+00495ae0	FUN_00495ae0	terminate	VC5 archive/LIBC.LIB/hooks.obj	84	144	84	match	
+00495b70	FUN_00495b70	terminate	VC5 archive/LIBC.LIB/hooks.obj	101	144	99	match	
+00495c00	__XcptFilter	_XcptFilter	VC5 archive/LIBC.LIB/winxfltr.obj	318	320	318	match	
+00495d40	_xcptlookup	xcptlookup	VC5 archive/LIBC.LIB/winxfltr.obj	69	80	69	match	
+00495d90	FUN_00495d90	_ismbblead	VC5 archive/LIBC.LIB/ismbbyte.obj	18	32	18	match	
+00495db0	FUN_00495db0	x_ismbbtype	VC5 archive/LIBC.LIB/ismbbyte.obj	58	64	58	match	
+00495df0	FUN_00495df0	_setenvp	VC5 archive/LIBC.LIB/stdenvp.obj	238	240	238	match	
+00495ee0	FUN_00495ee0	_setargv	VC5 archive/LIBC.LIB/stdargv.obj	158	160	158	match	
+00495f80	FUN_00495f80	parse_cmdline	VC5 archive/LIBC.LIB/stdargv.obj	527	528	527	match	
+00496190	FUN_00496190	__crtGetEnvironmentStringsA	VC5 archive/LIBC.LIB/aw_env.obj	342	352	342	match	
+004962f0	FUN_004962f0	_setmbcp	VC5 archive/LIBC.LIB/mbctype.obj	490	496	490	match	
+004964e0	FUN_004964e0	getSystemCP	VC5 archive/LIBC.LIB/mbctype.obj	77	80	77	match	
+00496530	FUN_00496530	CPtoLCID	VC5 archive/LIBC.LIB/mbctype.obj	56	96	56	match	
+00496590	FUN_00496590	setSBCS	VC5 archive/LIBC.LIB/mbctype.obj	45	48	45	match	
+004965c0	FUN_004965c0	__initmbctable	VC5 archive/LIBC.LIB/mbctype.obj	11	16	11	match	
+004965d0	FUN_004965d0	_ioinit	VC5 archive/LIBC.LIB/ioinit.obj	504	512	504	match	
+00496895	FUN_00496895	_seh_longjmp_unwind	VC5 archive/LIBC.LIB/exsup3.obj	27	27	27	match	
+004968b0	FUN_004968b0	_FF_MSGBANNER	VC5 archive/LIBC.LIB/crt0msg.obj	61	64	61	match	
+004968f0	FUN_004968f0	_NMSG_WRITE	VC5 archive/LIBC.LIB/crt0msg.obj	470	480	470	match	
+00496ad0	FUN_00496ad0	__crtGetStringTypeA	VC5 archive/LIBC.LIB/aw_str.obj	301	304	301	match	
+00496c00	FUN_00496c00	_lseek	VC5 archive/LIBC.LIB/lseek.obj	189	192	189	match	
+00496cc0	FUN_00496cc0	_write	VC5 archive/LIBC.LIB/write.obj	542	544	542	match	
+00496ee0	FUN_00496ee0	_dosmaperr	VC5 archive/LIBC.LIB/dosmap.obj	103	112	103	match	
+00496f50	FUN_00496f50	__loctotime_t	VC5 archive/LIBC.LIB/dtoxtime.obj	226	240	226	match	
+00497040	FUN_00497040	_filbuf	VC5 archive/LIBC.LIB/_filbuf.obj	236	240	236	match	
+00497130	FUN_00497130	_read	VC5 archive/LIBC.LIB/read.obj	596	608	596	match	
+00497390	__commit	_commit	VC5 archive/LIBC.LIB/commit.obj	91	96	91	match	
+004973f0	___initstdio	__initstdio	VC5 archive/LIBC.LIB/_file.obj	185	192	185	match	
+004974b0	___endstdio	__endstdio	VC5 archive/LIBC.LIB/_file.obj	20	32	20	match	
+004974d0	FUN_004974d0	_stbuf	VC5 archive/LIBC.LIB/_sftbuf.obj	159	160	159	match	
+00497570	FUN_00497570	_ftbuf	VC5 archive/LIBC.LIB/_sftbuf.obj	84	96	84	match	
+004975d0	FUN_004975d0	tolower	VC5 archive/LIBC.LIB/tolower.obj	252	256	252	match	
+004976d0	FUN_004976d0	_mbsnbcpy	VC5 archive/LIBC.LIB/mbsnbcpy.obj	147	160	147	match	
+00497770	FUN_00497770	_control87	VC5 archive/LIBC.LIB/ieee87.obj	59	64	59	match	
+004977b0	FUN_004977b0	_controlfp	VC5 archive/LIBC.LIB/ieee87.obj	24	32	24	match	
+004977d0	FUN_004977d0	_abstract_cw	VC5 archive/LIBC.LIB/ieee87.obj	150	160	150	match	
+00497870	FUN_00497870	_hw_cw	VC5 archive/LIBC.LIB/ieee87.obj	139	144	139	match	
+00497900	FUN_00497900	_ZeroTail	VC5 archive/LIBC.LIB/intrncvt.obj	102	112	102	match	
+00497970	FUN_00497970	_IncMan	VC5 archive/LIBC.LIB/intrncvt.obj	105	112	105	match	
+004979e0	FUN_004979e0	_RoundMan	VC5 archive/LIBC.LIB/intrncvt.obj	157	160	157	match	
+00497a80	FUN_00497a80	_CopyMan	VC5 archive/LIBC.LIB/intrncvt.obj	29	32	29	match	
+00497aa0	FUN_00497aa0	_FillZeroMan	VC5 archive/LIBC.LIB/intrncvt.obj	15	16	15	match	
+00497ab0	FUN_00497ab0	_IsZeroMan	VC5 archive/LIBC.LIB/intrncvt.obj	29	32	29	match	
+00497ad0	FUN_00497ad0	_ShrMan	VC5 archive/LIBC.LIB/intrncvt.obj	177	192	177	match	
+00497b90	FUN_00497b90	_ld12cvt	VC5 archive/LIBC.LIB/intrncvt.obj	463	464	463	match	
+00497d60	FUN_00497d60	_ld12tod	VC5 archive/LIBC.LIB/intrncvt.obj	24	32	24	match	
+00497d80	FUN_00497d80	_ld12tof	VC5 archive/LIBC.LIB/intrncvt.obj	24	32	24	match	
+00497da0	FUN_00497da0	_atodbl	VC5 archive/LIBC.LIB/intrncvt.obj	56	64	56	match	
+00497de0	FUN_00497de0	_atodbl	VC5 archive/LIBC.LIB/intrncvt.obj	56	64	56	match	
+00497e20	FUN_00497e20	_fptostr	VC5 archive/LIBC.LIB/_fptostr.obj	145	160	145	match	
+00497ec0	FUN_00497ec0	_fltout	VC5 archive/LIBC.LIB/cfout.obj	115	128	115	match	
+00497f40	FUN_00497f40	__dtold	VC5 archive/LIBC.LIB/cfout.obj	190	192	190	match	
+00498000	FUN_00498000	memcpy	VC5 archive/LIBC.LIB/memcpy.obj	664	821	664	match	
+00498340	FUN_00498340	_fptrap	VC5 archive/LIBC.LIB/crt0fp.obj	11	16	11	match	
+00498350	FUN_00498350	__strgtold12	VC5 archive/LIBC.LIB/strgtold.obj	1632	1936	1632	match	
+00498ae0	FUN_00498ae0	_getbuf	VC5 archive/LIBC.LIB/_getbuf.obj	93	96	93	match	
+00498b40	FUN_00498b40	_isatty	VC5 archive/LIBC.LIB/isatty.obj	40	48	40	match	
+00498b70	FUN_00498b70	wctomb	VC5 archive/LIBC.LIB/wctomb.obj	113	128	113	match	
+00498bf0	__aulldiv	_aulldiv	VC5 archive/LIBC.LIB/ulldiv.obj	104	104	104	match	
+00498c60	__aullrem	_aullrem	VC5 archive/LIBC.LIB/ullrem.obj	117	117	117	match	
+00498ce0	FUN_00498ce0	_87except	VC5 archive/LIBC.LIB/87except.obj	256	288	256	match	
+00498e00	FUN_00498e00	mbtowc	VC5 archive/LIBC.LIB/mbtowc.obj	252	256	252	match	
+00498f00	FUN_00498f00	isspace	VC5 archive/LIBC.LIB/_ctype.obj	42	48	42	match	
+00498f30	__allshl	_allshl	VC5 archive/LIBC.LIB/llshl.obj	31	31	31	match	
+00498f50	FUN_00498f50	ungetc	VC5 archive/LIBC.LIB/ungetc.obj	131	144	131	match	
+00498fe0	FUN_00498fe0	_alloc_osfhnd	VC5 archive/LIBC.LIB/osfinfo.obj	188	192	188	match	
+004990a0	FUN_004990a0	_set_osfhnd	VC5 archive/LIBC.LIB/osfinfo.obj	163	176	163	match	
+00499150	FUN_00499150	_free_osfhnd	VC5 archive/LIBC.LIB/osfinfo.obj	148	160	148	match	
+004991f0	FUN_004991f0	_get_osfhandle	VC5 archive/LIBC.LIB/osfinfo.obj	68	80	68	match	
+00499240	FUN_00499240	_sopen	VC5 archive/LIBC.LIB/open.obj	876	960	876	match	
+00499600	?__CxxUnhandledExceptionFilter@@YGJPAU_EXCEPTION_POINTERS@@@Z	__CxxUnhandledExceptionFilter	VC5 archive/LIBC.LIB/unhandld.obj	83	96	83	match	
+00499660	?__CxxSetUnhandledExceptionFilter@@YAXXZ	__CxxSetUnhandledExceptionFilter	VC5 archive/LIBC.LIB/unhandld.obj	17	32	17	match	
+00499680	?__CxxRestoreUnhandledExceptionFilter@@YAXXZ	__CxxRestoreUnhandledExceptionFilter	VC5 archive/LIBC.LIB/unhandld.obj	13	16	13	match	
+00499690	FUN_00499690	_ValidateRead	VC5 archive/LIBC.LIB/validate.obj	32	32	32	match	
+004996b0	FUN_004996b0	_ValidateWrite	VC5 archive/LIBC.LIB/validate.obj	32	32	32	match	
+004996d0	FUN_004996d0	_ValidateExecute	VC5 archive/LIBC.LIB/validate.obj	27	32	27	match	
+004996f0	_abort	abort	VC5 archive/LIBC.LIB/abort.obj	27	32	27	match	
+00499710	FUN_00499710	wcslen	VC5 archive/LIBC.LIB/wcslen.obj	30	32	30	match	
+00499730	FUN_00499730	__crtMessageBoxA	VC5 archive/LIBC.LIB/crtmbox.obj	143	144	143	match	
+004997c0	FUN_004997c0	calloc	VC5 archive/LIBC.LIB/calloc.obj	152	160	152	match	
+00499860	FUN_00499860	__tzset	VC5 archive/LIBC.LIB/tzset.obj	21	32	21	match	
+00499880	FUN_00499880	_tzset	VC5 archive/LIBC.LIB/tzset.obj	683	688	683	match	
+00499b30	FUN_00499b30	_isindst	VC5 archive/LIBC.LIB/tzset.obj	617	624	617	match	
+00499da0	FUN_00499da0	cvtdate	VC5 archive/LIBC.LIB/tzset.obj	412	416	412	match	
+00499f40	__fcloseall	_fcloseall	VC5 archive/LIBC.LIB/closeall.obj	104	112	104	match	
+00499fb0	FUN_00499fb0	__addl	VC5 archive/LIBC.LIB/mantold.obj	35	48	35	match	
+00499fe0	FUN_00499fe0	__add_12	VC5 archive/LIBC.LIB/mantold.obj	104	112	104	match	
+0049a050	FUN_0049a050	__shl_12	VC5 archive/LIBC.LIB/mantold.obj	46	48	46	match	
+0049a080	FUN_0049a080	__shr_12	VC5 archive/LIBC.LIB/mantold.obj	45	48	45	match	
+0049a0b0	FUN_0049a0b0	__mtold12	VC5 archive/LIBC.LIB/mantold.obj	241	256	241	match	
+0049a1b0	FUN_0049a1b0	$I10_OUTPUT	VC5 archive/LIBC.LIB/x10fout.obj	898	912	898	match	
+0049a540	FUN_0049a540	__ld12mul	VC5 archive/LIBC.LIB/tenpow.obj	696	704	696	match	
+0049a800	FUN_0049a800	__multtenpow12	VC5 archive/LIBC.LIB/tenpow.obj	138	144	138	match	
+0049a890	FUN_0049a890	_chsize	VC5 archive/LIBC.LIB/chsize.obj	378	384	378	match	
+0049aa10	FUN_0049aa10	raise	VC5 archive/LIBC.LIB/winsig.obj	320	384	320	match	
+0049ab90	FUN_0049ab90	siglookup	VC5 archive/LIBC.LIB/winsig.obj	71	80	71	match	
+0049abe0	FUN_0049abe0	wcstombs	VC5 archive/LIBC.LIB/wcstombs.obj	489	496	489	match	
+0049add0	FUN_0049add0	wcsncnt	VC5 archive/LIBC.LIB/wcstombs.obj	50	64	50	match	
+0049ae10	FUN_0049ae10	getenv	VC5 archive/LIBC.LIB/getenv.obj	142	144	142	match	
+0049aea0	FUN_0049aea0	_setmode	VC5 archive/LIBC.LIB/setmode.obj	126	128	126	match	
+0049af20	FUN_0049af20	_mbsnbicoll	VC5 archive/LIBC.LIB/mbsnbico.obj	59	64	59	match	
+0049af60	FUN_0049af60	__wtomb_environ	VC5 archive/LIBC.LIB/wtombenv.obj	122	128	122	match	
+0049afe0	FUN_0049afe0	__crtCompareStringA	VC5 archive/LIBC.LIB/aw_cmp.obj	709	720	709	match	
+0049b2b0	FUN_0049b2b0	__crtsetenv	VC5 archive/LIBC.LIB/setenv.obj	515	528	515	match	
+0049b4c0	FUN_0049b4c0	findenv	VC5 archive/LIBC.LIB/setenv.obj	116	128	116	match	
+0049b540	FUN_0049b540	copy_environ	VC5 archive/LIBC.LIB/setenv.obj	111	112	111	match	
+0049b5b0	FUN_0049b5b0	_mbschr	VC5 archive/LIBC.LIB/mbschr.obj	171	176	171	match	
+0049b660	FUN_0049b660	_mbsdup	VC5 archive/LIBC.LIB/mbsdup.obj	80	80	80	match	
+0049dab0	__strnicmp	_strnicmp	VC5 archive/LIBC.LIB/strnicmp.obj	173	173	173	match	
+0049db60	FUN_0049db60	_itoa	VC5 archive/LIBC.LIB/xtoa.obj	61	64	61	match	
+0049dba0	FUN_0049dba0	xtoa	VC5 archive/LIBC.LIB/xtoa.obj	97	112	97	match	
+0049dc10	FUN_0049dc10	_strlwr	VC5 archive/LIBC.LIB/strlwr.obj	182	192	182	match	
+0049dcd0	FUN_0049dcd0	_strupr	VC5 archive/LIBC.LIB/strupr.obj	182	192	182	match	

@@ -1,0 +1,274 @@
+{
+ "LegoRR/Advisor.cpp": [
+  {
+   "name": "unused_004b31c0",
+   "addr": "0x004b31c0",
+   "size": 8
+  }
+ ],
+ "LegoRR/AITask.cpp": [
+  {
+   "name": "unused_004b8064",
+   "addr": "0x004b8064",
+   "size": 2480
+  }
+ ],
+ "LegoRR/FrontEnd.cpp": [
+  {
+   "name": "unused_004a1f40",
+   "addr": "0x004a1f40",
+   "size": 8
+  },
+  {
+   "name": "unused_004d7908",
+   "addr": "0x004d7908",
+   "size": 512
+  },
+  {
+   "name": "unused_004db848",
+   "addr": "0x004db848",
+   "size": 8
+  },
+  {
+   "name": "unused_004db8d8",
+   "addr": "0x004db8d8",
+   "size": 4
+  },
+  {
+   "name": "unused_00557844",
+   "addr": "0x00557844",
+   "size": 12
+  }
+ ],
+ "LegoRR/Info.cpp": [
+  {
+   "name": "unused_004dcd4c",
+   "addr": "0x004dcd4c",
+   "size": 4
+  }
+ ],
+ "LegoRR/Lego.cpp": [
+  {
+   "name": "unused_004de210",
+   "addr": "0x004de210",
+   "size": 512
+  },
+  {
+   "name": "unused_004de590",
+   "addr": "0x004de590",
+   "size": 512
+  }
+ ],
+ "LegoRR/Message.cpp": [
+  {
+   "name": "unused_004ff2a0",
+   "addr": "0x004ff2a0",
+   "size": 1720
+  }
+ ],
+ "LegoRR/NERPs.cpp": [
+  {
+   "name": "unused_004ff9c0",
+   "addr": "0x004ff9c0",
+   "size": 512
+  },
+  {
+   "name": "unused_00555df4",
+   "addr": "0x00555df4",
+   "size": 12
+  }
+ ],
+ "LegoRR/ObjInfo.cpp": [
+  {
+   "name": "unused_004ffee0",
+   "addr": "0x004ffee0",
+   "size": 512
+  }
+ ],
+ "LegoRR/Panels.cpp": [
+  {
+   "name": "unused_00500898",
+   "addr": "0x00500898",
+   "size": 512
+  }
+ ],
+ "LegoRR/Text.cpp": [
+  {
+   "name": "unused_0050366c",
+   "addr": "0x0050366c",
+   "size": 516
+  }
+ ],
+ "Gods98/Mesh.cpp": [
+  {
+   "name": "unused_005405dc",
+   "addr": "0x005405dc",
+   "size": 524
+  }
+ ],
+ "Gods98/Dxbug.cpp": [
+  {
+   "name": "unused_004af9e1",
+   "addr": "0x004af9e1",
+   "size": 7
+  },
+  {
+   "name": "unused_005490c0",
+   "addr": "0x005490c0",
+   "size": 8
+  }
+ ],
+ "LegoRR/SpiderWeb.cpp": [
+  {
+   "name": "unused_005520f0",
+   "addr": "0x005520f0",
+   "size": 16
+  }
+ ],
+ "LegoRR/Smoke.cpp": [
+  {
+   "name": "unused_00552134",
+   "addr": "0x00552134",
+   "size": 12
+  }
+ ],
+ "LegoRR/ScrollInfo.cpp": [
+  {
+   "name": "unused_00552164",
+   "addr": "0x00552164",
+   "size": 28
+  }
+ ],
+ "LegoRR/Roof.cpp": [
+  {
+   "name": "unused_00552970",
+   "addr": "0x00552970",
+   "size": 16
+  }
+ ],
+ "LegoRR/Rewards.cpp": [
+  {
+   "name": "unused_00555bd0",
+   "addr": "0x00555bd0",
+   "size": 16
+  }
+ ],
+ "LegoRR/PTL.cpp": [
+  {
+   "name": "unused_00555d24",
+   "addr": "0x00555d24",
+   "size": 28
+  }
+ ],
+ "LegoRR/LegoCamera.cpp": [
+  {
+   "name": "unused_00556094",
+   "addr": "0x00556094",
+   "size": 12
+  },
+  {
+   "name": "unused_005560b0",
+   "addr": "0x005560b0",
+   "size": 16
+  }
+ ],
+ "LegoRR/Bubble.cpp": [
+  {
+   "name": "unused_00557d54",
+   "addr": "0x00557d54",
+   "size": 20
+  }
+ ],
+ "Gods98/Compress.cpp": [
+  {
+   "name": "unused_004b2cd4",
+   "addr": "0x004b2cd4",
+   "size": 52
+  },
+  {
+   "name": "unused_00557d69",
+   "addr": "0x00557d69",
+   "size": 3
+  },
+  {
+   "name": "unused_00558094",
+   "addr": "0x00558094",
+   "size": 12
+  }
+ ],
+ "Gods98/Init.cpp": [
+  {
+   "name": "unused_005754e4",
+   "addr": "0x005754e4",
+   "size": 16
+  }
+ ],
+ "Gods98/Errors.cpp": [
+  {
+   "name": "unused_005764f8",
+   "addr": "0x005764f8",
+   "size": 8
+  }
+ ],
+ "Gods98/Sound.cpp": [
+  {
+   "name": "unused_005765c8",
+   "addr": "0x005765c8",
+   "size": 24
+  }
+ ],
+ "Gods98/Files.cpp": [
+  {
+   "name": "unused_0076a9e4",
+   "addr": "0x0076a9e4",
+   "size": 28
+  }
+ ],
+ "Gods98/DirectDraw.cpp": [
+  {
+   "name": "unused_0076acc8",
+   "addr": "0x0076acc8",
+   "size": 24
+  }
+ ],
+ "Gods98/Viewports.cpp": [
+  {
+   "name": "unused_0076ad6c",
+   "addr": "0x0076ad6c",
+   "size": 20
+  }
+ ],
+ "LegoRR/ToolTip.cpp": [
+  {
+   "name": "unused_00549514",
+   "addr": "0x00549514",
+   "size": 12
+  },
+  {
+   "name": "unused_0054bf0c",
+   "addr": "0x0054bf0c",
+   "size": 20
+  }
+ ],
+ "LegoRR/Flocks.cpp": [
+  {
+   "name": "unused_004a1efc",
+   "addr": "0x004a1efc",
+   "size": 4
+  }
+ ],
+ "Gods98/Images.cpp": [
+  {
+   "name": "unused_004aaeb5",
+   "addr": "0x004aaeb5",
+   "size": 27
+  }
+ ],
+ "Gods98/Lws.cpp": [
+  {
+   "name": "unused_004ab6ca",
+   "addr": "0x004ab6ca",
+   "size": 22
+  }
+ ]
+}

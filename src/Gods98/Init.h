@@ -1,0 +1,104 @@
+// Init.h : 
+//
+/// APIS: -
+/// DEPENDENCIES: Main, DirectDraw, (Errors)
+/// DEPENDENTS: Main
+
+#pragma once
+
+#include "../platform/windows.h"
+
+#include "../common.h"
+
+#include "DirectDraw.h"
+
+namespace Gods98
+{; // !<---
+
+/**********************************************************************************
+ ******** Structures
+ **********************************************************************************/
+
+#pragma region Structs
+
+struct Init_Globs
+{
+	/*00000,4*/ uint32 driverCount;
+	/*00004,4*/ uint32 deviceCount;
+	/*00008,4*/ uint32 modeCount;
+	/*0000c,1590*/ Graphics_Driver drivers[GRAPHICS_MAXDRIVERS];
+	/*0159c,1590*/ Graphics_Device devices[GRAPHICS_MAXDEVICES];
+	/*02b2c,d480*/ Graphics_Mode modes[GRAPHICS_MAXMODES];
+	/*0ffac,4*/ const Graphics_Driver* selDriver;
+	/*0ffb0,4*/ const Graphics_Device* selDevice;
+	/*0ffb4,4*/ const Graphics_Mode* selMode;
+	/*0ffb8,4*/ bool32 selFullScreen;
+	/*0ffbc,4*/ bool32 wasFullScreen;
+	/*0ffc0,d480*/ Graphics_Mode validModes[GRAPHICS_MAXMODES];
+	/*1d440,4*/ uint32 validModeCount;
+	/*1d444*/
+};
+assert_sizeof_at(Init_Globs, 0x1d444, 42);
+
+#pragma endregion
+
+/**********************************************************************************
+ ******** Globals
+ **********************************************************************************/
+
+#pragma region Globals
+
+// <LegoRR.exe: address not established>
+extern Init_Globs initGlobs;
+
+#pragma endregion
+
+/**********************************************************************************
+ ******** Functions
+ **********************************************************************************/
+
+#pragma region Functions
+
+// Entry point for Init "Mode Selection" dialog.
+//  Calls the appropriate DirectDraw_Setup function after a mode has been selected.
+// <LegoRR.exe @0049d030>
+bool32 __cdecl Init_Initialise(bool32 setup, bool32 debug, bool32 best, bool32 window, const char* noHALMsg);
+
+// <LegoRR.exe @0049d2f0>
+BOOL __stdcall Init_DialogProc(HWND hWndDlg, UINT uMsg, WPARAM wParam, LPARAM lParam);
+
+// Change the FullScreen mode setting, and update the "Screen Mode" / "Window Size" label text.
+// <LegoRR.exe @0049d5e0>
+void __cdecl Init_SetFullScreen(HWND hWndDlg, bool32 on);
+
+// Rebuild (enumerate through) and repopulate the listbox of modes.
+// Only modes registered as supported by the game will appear in the listbox.
+// <LegoRR.exe @0049d630>
+void __cdecl Init_SetModeList(HWND hWndDlg);
+
+// Rebuild (enumerate through) and repopulate the listbox of devices.
+// <LegoRR.exe @0049d780>
+void __cdecl Init_SetDeviceList(HWND hWndDlg);
+
+// Register a mode that the game supports.
+// Although this assigns to a table using the same ScreenMode structure,
+//  only the width, height, and depth fields are assigned.
+// <LegoRR.exe @0049d870>
+void __cdecl Init_AddValidMode(uint32 width, uint32 height, uint32 depth);
+
+// Check if the selected system-available screen mode is supported by the game.
+// <LegoRR.exe @0049d8d0>
+bool32 __cdecl Init_IsValidMode(uint32 mode);
+
+// Get the index of a system-available mode from the display name used in the listbox.
+// <LegoRR.exe @0049d950>
+bool32 __cdecl Init_GetMode(const char* name, OUT uint32* mode);
+
+// Update FullScreen/Window radio buttons depending on whether
+// the currently selected driver allows windowed mode.
+// <LegoRR.exe @0049d9d0>
+void __cdecl Init_HandleWindowButton(HWND hWndDlg);
+
+#pragma endregion
+
+}

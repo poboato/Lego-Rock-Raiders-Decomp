@@ -1,0 +1,72 @@
+[
+ {
+  "member": "strstr.obj",
+  "section": 1,
+  "offset": 0,
+  "address": "0048da50",
+  "bytes": 128
+ },
+ {
+  "member": "strchr.obj",
+  "section": 1,
+  "offset": 0,
+  "address": "00491490",
+  "bytes": 5
+ },
+ {
+  "member": "acos.obj",
+  "section": 1,
+  "offset": 29,
+  "address": "0048e0ad",
+  "bytes": 174
+ },
+ {
+  "member": "common.obj",
+  "section": 1,
+  "offset": 158,
+  "address": "0049207e",
+  "bytes": 13
+ },
+ {
+  "member": "sqrt.obj",
+  "section": 1,
+  "offset": 0,
+  "address": "0048e5c0",
+  "bytes": 186
+ },
+ {
+  "member": "87disp.obj",
+  "section": 1,
+  "offset": 243,
+  "address": "00491ea3",
+  "bytes": 215
+ },
+ {
+  "member": "common.obj",
+  "section": 1,
+  "offset": 213,
+  "address": "004920b5",
+  "bytes": 183
+ },
+ {
+  "member": "adj_fdiv.obj",
+  "section": 1,
+  "offset": 0,
+  "address": "004923c0",
+  "bytes": 2054
+ },
+ {
+  "member": "adj_fdiv.obj",
+  "section": 1,
+  "offset": 2750,
+  "address": "00492e7e",
+  "bytes": 717
+ },
+ {
+  "member": "exsup3.obj",
+  "section": 1,
+  "offset": 0,
+  "address": "004967d0",
+  "bytes": 224
+ }
+]

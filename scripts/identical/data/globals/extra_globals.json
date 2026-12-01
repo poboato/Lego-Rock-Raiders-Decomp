@@ -1,0 +1,10 @@
+{
+ "?c_NERPsRuntime_TutorialActionCallback@LegoRR@@3P6AHPAUBlockPointer@1@IIPAX@ZA": {
+  "stock_addr": "0x004a676c",
+  "size": 4
+ },
+ "?s_FrontLevelSelectNames@LegoRR@@3PAY0EAA@DA": {
+  "stock_addr": "0x004d7b48",
+  "size": 4
+ }
+}

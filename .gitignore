@@ -1,0 +1,14 @@
+# Never commit game files, compilers or build output.
+bin/
+tools/
+build/vcmatch/
+include/d3drm/
+*.exe
+*.dll
+*.iso
+*.wad
+*.lib
+*.obj
+*.pdb
+__pycache__/
+*.py[cod]

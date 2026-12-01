@@ -1,0 +1,116 @@
+// Animation.h : Header file for the C G98CAnimation wrapper around the C++ implementation.
+//
+/// PURPOSE: Animation is only by the Credits looping starfield background AVI.
+///          This uses the AVIFile API, and thus is likely restricted to this file format.
+///          This is likely used over the VideoPlayer class, since it offers more flexibility
+///          with rendering, which allows drawing the credits text over-top and manually handling
+///          video looping.
+///
+/// INITIALISE: Call `Animation_Initialise(IDirectDraw4*)` once on startup. `IDirectDraw4*` is not owned by this module.
+///             (no cleanup)
+/// GLOBALS: private
+/// FILEIO: Data[std]
+/// APIS: IDirectDraw4, IDirectDrawClipper(unused), IDirectDrawPalette, IDirectDrawSurface[14]
+///       IAVIStream, IGetFrame
+/// DEPENDENCIES: DirectDraw, Files
+/// DEPENDENTS: Credits
+
+#pragma once
+
+#include "../common.h"
+#include "geometry.h"
+
+/**********************************************************************************
+ ******** Forward Global Namespace Declarations
+ **********************************************************************************/
+
+#pragma region Forward Declarations
+
+struct IDirectDraw4;
+
+#pragma endregion
+
+namespace Gods98
+{; // !<---
+
+/**********************************************************************************
+ ******** Typedefs
+ **********************************************************************************/
+
+#pragma region Typedefs
+
+// C wrapper typedef around G98CAnimation class.
+typedef void Animation_t;
+
+#pragma endregion
+
+/**********************************************************************************
+ ******** Structures
+ **********************************************************************************/
+
+#pragma region Structs
+
+struct Animation_Globs
+{
+	/*0,1*/ bool g98NoAvis;
+	///*1,3*/ uint8 padding1[3];
+	/*4,4*/ IDirectDraw4* ddraw;
+	/*8*/
+};
+assert_sizeof_at(Animation_Globs, 0x8, 62);
+
+#pragma endregion
+
+/**********************************************************************************
+ ******** Globals
+ **********************************************************************************/
+
+#pragma region Globals
+
+// <LegoRR.exe @00533998>
+extern Animation_Globs animationGlobs;
+
+#pragma endregion
+
+/**********************************************************************************
+ ******** Functions
+ **********************************************************************************/
+
+#pragma region Functions
+
+// <LegoRR.exe: address not established>
+void __cdecl Animation_Initialise(IDirectDraw4* directDraw);
+
+
+
+
+// <LegoRR.exe @0047ec90>
+Animation_t* __cdecl Animation_Load(const char* fName);
+
+// <LegoRR.exe @0047ecf0>
+bool32 __cdecl Animation_Update(Animation_t* anim);
+
+// <LegoRR.exe @0047ed00>
+void __cdecl Animation_BlitToBackBuffer(Animation_t* anim, const Rect2I* destRect);
+
+// Sets the animation time in frame units.
+// <LegoRR.exe @0047ed40>
+void __cdecl Animation_SetTime(Animation_t* anim, uint32 time);
+
+// Gets the animation time in frame units.
+// <LegoRR.exe @0047ed50>
+uint32 __cdecl Animation_GetTime(const Animation_t* anim);
+
+// Gets the animation length in frame units.
+// <LegoRR.exe @0047ed60>
+uint32 __cdecl Animation_GetLength(const Animation_t* anim);
+
+// <LegoRR.exe @0047ed70>
+void __cdecl Animation_Free(Animation_t* anim);
+
+// <LegoRR.exe @0047ed80>
+bool32 __cdecl Animation_IsOk(const Animation_t* anim);
+
+#pragma endregion
+
+}

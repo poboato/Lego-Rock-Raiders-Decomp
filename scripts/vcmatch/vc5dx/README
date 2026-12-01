@@ -1,0 +1,5 @@
+DirectX 6 headers for Visual C++ 5.0 (whose SDK is DirectX 3), copied from
+mingw-w64. The d3d*, ddraw, dinput and dsound headers are copyright the Wine
+project (LGPL 2.1 or later; see LICENSES/LGPL-2.1.txt at the repository root).
+The two _mingw_* helpers are public domain. Searched before the compiler's own
+INCLUDE.
